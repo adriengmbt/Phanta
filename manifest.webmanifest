@@ -1,0 +1,16 @@
+{
+  "id": "./",
+  "name": "Repère, plan du parc",
+  "short_name": "Repère",
+  "description": "Ma position en direct dans le parc, avec les attractions et les temps d'attente.",
+  "lang": "fr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4c430",
+  "theme_color": "#ffffff",
+  "icons": [
+    { "src": "icon.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
